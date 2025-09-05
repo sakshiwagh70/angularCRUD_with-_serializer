@@ -1,0 +1,31 @@
+.student-detail {
+  margin-bottom: 15px;
+}
+
+.student-detail label {
+  font-weight: 600;
+  color: #5a5c69;
+  margin-bottom: 5px;
+}
+
+.student-detail div {
+  padding: 8px 12px;
+  background-color: #f8f9fc;
+  border-radius: 6px;
+}
+
+.status-badge {
+  padding: 0.35em 0.65em;
+  border-radius: 0.35rem;
+  font-weight: 500;
+}
+
+.badge-active {
+  background-color: rgba(28, 200, 138, 0.2);
+  color: #1cc88a;
+}
+
+.badge-inactive {
+  background-color: rgba(231, 74, 59, 0.2);
+  color: #e74a3b;
+}
